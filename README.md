@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B2345,50:9B82B8,100:F3B6CE&height=180&section=header&text=hello,%20world!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
-# ☕︎ hi, i'm julia! ♡
+# ☕︎ hi, i'm julia! :)
 
 ### `developer` · `creative thinker` · `lifelong learner`
 
@@ -123,7 +123,7 @@ A little bit of everything, always learning something new.
 | OurFile | A creative social platform focused on personalized profiles and digital identity | In progress |
 | More projects | Experiments, ideas and things I'm curious about | Coming soon |
 
-## ✿ github activity
+## =^o^= github activity
 
 <div align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=juliafpadilha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=17152B&title_color=F3B6CE&icon_color=9B82B8&text_color=FFFFFF" />
