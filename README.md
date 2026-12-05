@@ -1,19 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B2345,50:9B82B8,100:F3B6CE&height=180&section=header&text=hello,%20world!&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+<div align="center">
+<pre>
+┌──────────────────────────────────────────────────────┐
+│ ♡ julia.exe                                  _ □ ×   │
+├──────────────────────────────────────────────────────┤
+│                                                      │
+│   > booting environment...                           │
+│   > loading creativity.dll                           │
+│   > status: ready                                    │
+│                                                      │
+│   welcome to my little corner of the internet ୨୧     │
+│                                                      │
+└──────────────────────────────────────────────────────┘
+</pre>
+</div>
 
 # ☕︎ hi, i'm julia! :)
 
 ### `developer` · `creative thinker` · `lifelong learner`
-
-୨୧ welcome to my little corner of the internet ୨୧
 
 [![GitHub](https://img.shields.io/badge/GitHub-17152B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juliafpadilha)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-17152B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliafpadilha/)
 
 </div>
 
----
 
 ## ♡ about me
 
@@ -143,7 +154,12 @@ learning new things and collaborating on interesting projects.
 
 **thanks for visiting! come back anytime ♡**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B2345,50:9B82B8,100:F3B6CE&height=100&section=footer" width="100%"/>
+<div align="center">
 
+##
+
+`© 2026 julia padilha` · made with curiosity
+
+</div>
 </div>
 
