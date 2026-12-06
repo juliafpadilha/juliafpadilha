@@ -31,7 +31,7 @@
 ```python
 class Developer:
     def __init__(self):
-        self.name = "Julia Padila"
+        self.name = "Julia Padilha"
         self.education = "Information Systems"
         self.interests = [
             "Software Development",
